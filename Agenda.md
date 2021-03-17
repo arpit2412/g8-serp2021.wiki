@@ -7,9 +7,9 @@ Independent Review of Engineering Documents
 3.  Will there be 2 main modules for this project:
 Vulnerability detection method algorithm
 Evaluator (used to evaluate the the vulnerability detection method)
-4. Do you have any suggestions on where we get started?
+ 4. Do you have any suggestions on where we get started?
 
-5.Where can we get the skills in C/C++ software programming cause we all know python has the natural advantage in machine learning and deep learning fields.
+ 5.Where can we get the skills in C/C++ software programming cause we all know python has the natural advantage in machine learning and deep learning fields.
 
 6.How to determine the performance of the model? Or how to detect the “vulnerability” of the data input?
 
