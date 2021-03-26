@@ -1,4 +1,4 @@
-# Summary of Meeting #1 (Friday, 12th March) --Private Meeting
+# Summary of Meeting #1 (Friday, 12th March) --Group Meeting
 
 * Created individual branches on the Github repository.
 * Read the recommended paper from the client and discussed the research procedures of it. 
