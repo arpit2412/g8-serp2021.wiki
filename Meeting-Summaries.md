@@ -17,5 +17,5 @@
 
 
 
-
-  
+# Summary of Meeting #2 (Friday, 19th March) --Client Meeting
+* https://github.com/arpit2412/g8-serp2021/blob/main/Meeting%20Minutes/Meeting%20minutes_30.04.2021.docx
