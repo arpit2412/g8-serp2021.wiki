@@ -20,8 +20,8 @@ https://github.com/arpit2412/g8-serp2021/blob/main/Meeting%20Minutes/Meeting%20m
 # Summary of Meeting #4 (19th April) --Group Meeting
 https://github.com/arpit2412/g8-serp2021/blob/main/Meeting%20Minutes/Meeting%20minutes_19.04.2021.docx
 
-# Summary of Meeting #4 (25th April) --Group Meeting
+# Summary of Meeting #5 (25th April) --Group Meeting
 https://github.com/arpit2412/g8-serp2021/blob/main/Meeting%20Minutes/Meeting%20minutes_25042021.docx
 
-# Summary of Meeting #3 (30th April) --Client Meeting
+# Summary of Meeting #6 (30th April) --Client Meeting
 https://github.com/arpit2412/g8-serp2021/blob/main/Meeting%20Minutes/Meeting%20minutes_30.04.2021.docx
