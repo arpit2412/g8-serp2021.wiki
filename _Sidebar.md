@@ -5,7 +5,7 @@
 **Getting Started on Project**
 
 * [Agenda](https://github.com/arpit2412/g8-serp2021/wiki/Agenda)
-* [Diagrams](https://github.com/arpit2412/g8-serp2021/wiki/Diagrams)
+* [Gantt chart](https://github.com/arpit2412/g8-serp2021/wiki/Diagrams)
 * [Meeting Summaries](https://github.com/arpit2412/g8-serp2021/wiki/Meeting-Summaries)
 
 
