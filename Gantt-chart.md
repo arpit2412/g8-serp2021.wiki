@@ -1,2 +1,2 @@
-# Diagrams Page
+# Gantt Chart
 Includes our Gantt chart
