@@ -1,1 +1,1 @@
-# System Design
+![System Design](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/SystemDesign.png)
