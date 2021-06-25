@@ -1,1 +1,1 @@
-![Architecture Diagram](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/Architecture%20Diagram.png)
+![Architecture Diagram](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/Overall%20Architecture%20Diagram.png)
