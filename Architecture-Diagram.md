@@ -1,1 +1,3 @@
 ![Architecture Diagram](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/Overall%20Architecture%20Diagram.png)
+
+Regarding our project architecture, there are two main components, 1. the method 2. the application. The method component is to replicate the existing models from the scope and verify their authenticity，and produce corresponding benchmarks based on the evaluation of these models. Meanwhile, the application component is to build a framework to allow the other 9 developers to upload their own labeled data and replicate our evaluation procedure so that other developers are aware of the better-performing deep learning model.
