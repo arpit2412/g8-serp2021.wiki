@@ -5,3 +5,4 @@ In this process, Fan Zhang was our scrum master who has the role of allocating d
 #### Result Demonstration 
 By the end of this semester, the paper replication procedures were mainly conducted by Tianlei Qi and Fan Zhang while data collection and research-based scope identification were mostly conducted by Siqi Sun and David Wu. Throughout this process, Siqi Sun and David Wu had gained fundamental knowledge regarding deep learning-based vulnerability detection methods and can actively participate in the implementation under the guidance of other team members. Tianlei Qi and Fan Zhang have gained model training skills via two attempts of paper replication. 
 #### Gantt Chart for Semester 2
+![Project8-GanttChart](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/gantt%20chart%20for%20semester%202.pdf)
