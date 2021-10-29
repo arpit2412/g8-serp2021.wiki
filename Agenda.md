@@ -1,6 +1,6 @@
-Semester 1 Agenda
+# Semester 1 Agenda
 
-23rd Mar client meeting agenda:
+## 23rd Mar client meeting agenda:
 
 Independent Review of Engineering Documents
 
@@ -22,27 +22,28 @@ Evaluator (used to evaluate the the vulnerability detection method)
 
 8. Where can we find the sample sources?
 
-Week 7 agenda:
+## Week 7 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S1/Week7_ProjectA_Agenda.pdf
 
-Week 9 agenda:
+## Week 9 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S1/Week9_ProjectA_Agenda.pdf
 
-Week 11 agenda:
+## Week 11 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S1/Week11_ProjectA_Agenda.pdf
 
-Semester 2 Agenda
-Week 2 agenda:
+# Semester 2 Agenda
+
+## Week 2 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S2/Week2_ProjectB_Agenda.docx
 
-Week 4 agenda:
+## Week 4 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S2/Week4_ProjectB_Agenda.docx
 
-Week 6 agenda:
+## Week 6 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S2/Week6_ProjectB_Agenda.docx
 
-Week 8 agenda:
+## Week 8 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S2/Week8_ProjectB_Agenda.docx
 
-Week 10 agenda:
+## Week 10 agenda:
 https://github.com/arpit2412/g8-serp2021/blob/main/agenda/S2/Week10_ProjectB_Agenda.docx
