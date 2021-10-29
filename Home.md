@@ -2,7 +2,7 @@
 
 This project explores evaluating various deep learning-based cross-project vulnerability detection methods. Methods from different research papers will be replicated to provide a baseline for our evaluation framework. Our framework will be reproducible and can be adopted into future research for determining the optimum vulnerability detection method. Research papers(scope), source code, and feature extraction tools will be provided within this repository.<br /><br />
 
-## Papers Replicated/scope
+## Papers Replicated/Scope
 ### POSTER: Vulnerability Discovery with Function Representation Learning from Unlabeled Projects 
 This project explores using function-level vulnerability discovery within a cross-project scope. The AST representation will be the training data used for a bidirectional LSTM neural network. Typical Recurrent neural networks have difficulties in capturing long-term dependencies regarding continuous and fragment elements associated with vulnerability therefore the method combines RNN with LSTM cells to handle the vulnerabilities with long-term dependencies spanning multiple lines of code. The function level representation model machine learning model has demonstrated significant performance gains
 #### Paper: [https://dl.acm.org/doi/abs/10.1145/3133956.3138840](https://dl.acm.org/doi/abs/10.1145/3133956.3138840)
@@ -17,13 +17,21 @@ Understand is a commercial code enhancement tool for extracting function-level c
 CodeSensor is a robust code to Abstract Syntax Tree(AST) parser implemented by based on the concept of island grammars.<br />
 <b>Source:</b> [https://github.com/fabsx00/codesensor](https://github.com/fabsx00/codesensor)<br /><br />
 #### Results: <br /><br />
-![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/Paper%20Replication%20Attempt%20Results/POSTER%20Vulnerability%20Discovery%20with%20Function%20Representation%20Learning%20from%20Unlabeled%20Projects/results.png)<br /><br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/Poster_replication/paper%20replication%20attempt%20results/POSTER%20Vulnerability%20Discovery%20with%20Function%20Representation%20Learning%20from%20Unlabeled%20Projects/results.png)<br /><br /><br />
+
 
 ### Dual-component Deep domain Adaptation: A New Approach for Cross Project Software Vulnerability Detection
-To address the issue concerning the scarcity of labeled vulnerabilities in data sets used for software vulnerability detection, a deep domain adaptation solution is proposed. Using deep domain adaptation labelled vulnerability representations from a source dataset could be transferred to an unlabelled target dataset. this paper proposes a Dual Generator-Discriminator Deep Code Domain Adaptation Network (Dual-GD-DDAN) architecture for handling transfer learning from a labelled source to an unlabelled target dataset.
+To address the issue concerning the scarcity of labeled vulnerabilities in data sets used for software vulnerability detection, a deep domain adaptation soltuion is proposed. Using deep domain adaptation labelled vulnerability representations from a source dataset could be transfered to an unlabelled target dataset. this paper proposes an Dual Generator-Discriminator Deep Code Domain Adaptation Network (Dual-GD-DDAN) architecture for handling transfer learning from a labelled source to unlabelled target dataset.
 #### Paper: [https://link.springer.com/chapter/10.1007/978-3-030-47426-3_54](https://link.springer.com/chapter/10.1007/978-3-030-47426-3_54)
 #### Source code: [https://github.com/vannguyennd/dual-dan?fbclid=IwAR2fcuVwPvZlCtvUY3c_Bis0q6NND1jl5GS5UUMxvR9shOlef0doDzRUENk](https://github.com/vannguyennd/dual-dan?fbclid=IwAR2fcuVwPvZlCtvUY3c_Bis0q6NND1jl5GS5UUMxvR9shOlef0doDzRUENk)
+#### Tools:
+
+### joern 
+Joern will be utilized to analyze the source codes to get user-defined variables and functions.<br />
+<b>Source:</b> [https://joern.readthedocs.io/en/latest/]<br /><br />
 #### Results: <br /><br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/DDAN_DUAL_DDAN_COMPARSION2.png)<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/DDAN_DUAL_DDAN_COMPARSION1.png)<br />
 
 ## Validation Data
 
@@ -41,10 +49,24 @@ To address the issue concerning the scarcity of labeled vulnerabilities in data 
 ## System Design/Requirements
 ![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/resource/system%20design.png)<br /><br />
 
-## Future Work
-1. Our end goal is to finish replicating all methods from our scope. Our scope is expected to change as we may choose to add or remove research papers. We may eliminate papers from our scope where similarities in the underlying process are found to correspond with a different paper within our scope. We will add research papers based on their unique approach to project vulnerability detection.  
+## Performance Metrics
+In order to compare the performance of each model horizontally, we introduced five performance metrics: FNR, FPR, Recall, Precision and F1-score. The parameters of these performance indicators can be calculated through the confusion matrix of the model.<br />
+FNR (False Negative Rate, best = 0): FNR represents that in the positive class, how many samples are predicted to be the negative class which is an error rate. In the project, the FNR demonstrates that the rate of non-vulnerable functions has been identified as vulnerable. <br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/FNR_Calc.png)<br />
+FPR (False Positive Rate, best = 0): FPR represents that in the negative class, how many samples are predicted to be a positive class which is an error rate. In the project, FPR represents that the rate of the vulnerable function has been identified as non-vulnerable. Therefore, it directly demonstrates the capability of the model to correctly find out the vulnerable functions. FPR is one of our key performance indicators.<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/FPR_Calc.png)<br />
+Precision (best = 1): Model precision score represents the rate of the model correctly classifying the positive sample out of all the positive predictions made.<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/Precision_Calc.png)<br />
+Recall (best = 1): Model recall score represents the model’s ability to correctly predict the positives out of actual positives. The higher the recall score, the better the machine learning model is at identifying both positive and negative classes.<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/Recall_Calc.png)<br />
+F1-Score (best = 1): Model F1 score represents the model score as a function of precision and recall score. F1-score is a machine learning model performance metric that gives equal weight to both the Precision and Recall for measuring its performance in terms of accuracy. It’s often used as a single value that provides high-level information about the model’s output quality. Therefore, F1-score is one of our key performance indicators.<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/F1_Calc.png)<br />
 
-2. For the replication of the first paper we used Top K to measure the accuracy of the deep learning method. Once all the research papers from within our scope have been successfully replicated we will establish evaluation criteria for measuring the performance and accuracy of our various models. 
 
-3. Lastly, once performance evaluation has been completed we will design a reusable framework so others could replicate our process and produce similar results. Our framework will contain an interface for submitting results therefore a comprehensive report could be generated for drawing comparisons between different models, allowing careful selection of the most optimal vulnerability detection method.
+## LSTM, RF, DDAN and Dual-DDAN performance results
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/all_data_result.png)<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/FPR_PERFORMANCE.png)<br />
+![screenshot](https://github.com/arpit2412/g8-serp2021/blob/main/wiki_images/F1_PERFORMANCE.png)<br />
+
+
 
